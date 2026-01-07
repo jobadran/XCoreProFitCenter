@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>XCore Pro Fit Center</title>
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#0b0f1a">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="screen">
+
+	<div class="topLogo">
+	  <img src="assets/icon-512.jpg" alt="XCore logo">
+	</div>
+
+    <section class="card">
+      <video class="promo" controls playsinline muted>
+        <source src="assets/promo.mp4" type="video/mp4">
+      </video>
+    </section>
+	
+<section class="row">
+  <button class="btn light" onclick="openGallery('kids')">Kids Room</button>
+  <button class="btn light" onclick="openGallery('teens')">Teens Room</button>
+</section>
+  
+</div>
+    <div class="social-row">
+      <a class="social" href="https://www.instagram.com/xcoreprofitcenter" target="_blank">
+        <img src="assets/ig.png" alt="Instagram">
+      </a>
+    
+      <a class="social" href="https://www.facebook.com/share/17jjM3Z7Cg/?mibextid=wwXIfr" target="_blank">
+        <img src="assets/fb.png" alt="Facebook">
+      </a>
+    
+      <a class="social" href="https://wa.me/96171070110" target="_blank">
+        <img src="assets/wa.png" alt="WhatsApp">
+      </a>
+    
+      <a class="social" href="https://www.tiktok.com/@xcore.pro.fit.cen" target="_blank">
+        <img src="assets/tt.png" alt="TikTok">
+      </a>
+    </div>
+
+    <button class="btn primary" onclick="openMail()">
+      ✉️ Contact / Request
+    </button>
+
+    <button class="btn orange" onclick="openDrive()">📁 Gallery (Drive)</button>
+
+    <section id="gallery" class="gallery hidden">
+      <div class="galleryHeader">
+        <button class="btn small" onclick="closeGallery()">← Back</button>
+        <div class="galleryTitle" id="galleryTitle">Gallery</div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <div id="viewer" class="viewer hidden" onclick="closeViewer()">
+      <img id="viewerImg" alt="preview" />
+    </div>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
