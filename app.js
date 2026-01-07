@@ -5,17 +5,8 @@ const LINKS = {
   drive: "https://drive.google.com/drive/folders/15o9fF93Wqor9I-5NDVreCeB1UmORJOLh"
 };
 
-const KIDS = [
-  "assets/kids/kids_01.jpg",
-  "assets/kids/kids_02.jpg",
-  "assets/kids/kids_03.jpg",
-];
-
-const TEENS = [
-  "assets/teens/teens_01.jpg",
-  "assets/teens/teens_02.jpg",
-  "assets/teens/teens_03.jpg",
-];
+const KIDS  = ["assets/Kids/Kids_01.jpg","assets/Kids/Kids_02.jpg","assets/Kids/Kids_03.jpg","assets/kids/kids.mp4"];
+const TEENS = ["assets/Teens/Teens_01.jpg","assets/Teens/Teens_02.jpg","assets/Teens/Teens_03.jpg","assets/teens/teens.mp4"];
 
 function openInstagram(){ window.open(LINKS.instagram, "_blank"); }
 function openFacebook(){ window.open(LINKS.facebook, "_blank"); }
